@@ -7,6 +7,8 @@ patient data is transmitted. Being rebuilt as a Vite + TypeScript sister tool to
 cvai-tools, deploying to `churn.thecranialdoc.com` as a The Cranial Doc brand
 surface with a calibrated email/podcast/course funnel.
 
+Finding your way around: read docs/repo-map.md first and open only the files its row names.
+
 ## Deployment
 - **Platform:** Cloudflare Pages → `churn.thecranialdoc.com` (sister to cvai-tools).
 - **Build:** `npm run build` · **Output:** `dist` · **Node:** 20 (`.nvmrc`).
